@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Planetarium | Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header>
+  <div class="container">
+    <h1>Big Planetarium</h1>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="planet.html">Mars</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+  <section class="page-banner fade-in">
+    <h2>Space Question and Answer</h2>
+    <p>Test your knowledge about space with simple questions.</p>
+  </section>
+  <section class="quiz-section fade-in">
+    <h3>Question 1</h3>
+    <p>Which galaxy is our Solar System part of?</p>
+    <button onclick="showAnswer('answer1')">Show Answer</button>
+    <p id="answer1" class="answer">Answer: The Milky Way galaxy.</p>
+  </section>
+  <section class="quiz-section fade-in">
+    <h3>Question 2</h3>
+    <p>Which planet is known as the Red Planet?</p>
+    <button onclick="showAnswer('answer2')">Show Answer</button>
+    <p id="answer2" class="answer">Answer: Mars is known as the Red Planet.</p>
+  </section>
+  <section class="quiz-section fade-in">
+    <h3>Question 3</h3>
+    <p>Why does Mars look red?</p>
+    <button onclick="showAnswer('answer3')">Show Answer</button>
+    <p id="answer3" class="answer">Answer: Mars looks red because of iron oxide on its surface.</p>
+  </section>
+</main>
+<footer>
+  <p>&copy; 2026 Big Planetarium. Educational website prototype.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

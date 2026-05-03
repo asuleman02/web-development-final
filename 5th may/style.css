@@ -1,0 +1,334 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: white;
+  background-image: url("images/galaxy.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+main {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: rgba(0, 0, 0, 0.65);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  background-color: white;
+  color: black;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+header {
+  background-color: #111935;
+  padding: 25px 0;
+  border-bottom: 2px solid white;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 2.5rem;
+  color: #ffd700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+  background-color: #ffd700;
+  color: black;
+}
+
+.hero {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.hero-text,
+.hero-image {
+  flex: 1;
+  min-width: 280px;
+}
+
+.hero-text p {
+  margin-bottom: 15px;
+}
+
+.hero-text button {
+  margin-top: 10px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.info-section,
+.media-section,
+.audio-section,
+.page-banner,
+.planet-layout,
+.gallery-grid {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+h2,
+h3 {
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover,
+button:focus {
+  background-color: #ffd700;
+  color: black;
+}
+
+.clicked {
+  background-color: #ffd700;
+  color: black;
+}
+
+video,
+audio,
+iframe {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.planet-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.planet-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.planet-image img {
+  width: 80%;
+  max-width: 750px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 30px;
+  border-radius: 10px;
+}
+
+.planet-text {
+  max-width: 750px;
+}
+
+.planet-text h3 {
+  font-size: 1.4rem;
+}
+
+.info-section ul {
+  padding-left: 20px;
+}
+
+.info-section li {
+  margin-bottom: 8px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+figure {
+  background-color: #111935;
+  padding: 15px;
+  border-radius: 10px;
+  height: 520px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+figure:hover {
+  transform: scale(1.03);
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+figcaption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #ccc;
+  height: 60px;
+}
+
+.quiz-section {
+  width: 90%;
+  max-width: 800px;
+  margin: 25px auto;
+  background-color: #111935;
+  padding: 20px;
+  border-radius: 10px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.quiz-section:hover {
+  transform: scale(1.02);
+}
+
+.quiz-section button {
+  width: 100%;
+}
+
+.answer {
+  display: none;
+  margin-top: 10px;
+  color: #ccc;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #111935;
+  margin-top: 50px;
+}
+
+.high-contrast {
+  background-image: none;
+  background-color: black;
+  color: yellow;
+}
+
+.high-contrast main,
+.high-contrast header,
+.high-contrast footer,
+.high-contrast figure,
+.high-contrast .quiz-section {
+  background-color: black;
+}
+
+.high-contrast a {
+  color: yellow;
+}
+
+.high-contrast button {
+  background: yellow;
+  color: black;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero,
+  .planet-layout {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .planet-image img,
+  .gallery-grid img {
+    width: 100%;
+    height: auto;
+  }
+
+  figure {
+    height: auto;
+  }
+
+  figcaption {
+    height: auto;
+  }
+}
